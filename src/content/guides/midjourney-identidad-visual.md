@@ -16,7 +16,7 @@ amazonPicks:
     price: 18
 featured: false
 pubDate: 2026-08-27
-updatedDate: 2026-10-01
+updatedDate: 2026-12-02
 ---
 
 Midjourney no te entrega una marca. Te entrega direcciones para mirar. El símbolo vectorial se traza después, el nombre lo pones tú con una fuente cuya licencia hayas leído, y los colores de imprenta no salen del PNG. Esta guía es ese recorte. No es una prueba de un logotipo ni un veredicto de «la mejor dirección».
@@ -33,13 +33,13 @@ Si el no no está escrito, el modelo rellena con lo que más ha visto. En 2024 e
 
 ## Una dirección, y la forma del archivo
 
-La [lista de parámetros](https://docs.midjourney.com/hc/en-us/articles/32859204029709-Parameter-List), leída el 1 de octubre de 2026, dice que los parámetros van al final del texto, con un espacio antes de los guiones y sin comas ni puntos dentro del parámetro. La proporción se cambia con `--ar` o `--aspect`. Las imágenes salen cuadradas si no indicas otra cosa.
+La [lista de parámetros](https://docs.midjourney.com/hc/en-us/articles/32859204029709-Parameter-List), releída el 2 de diciembre de 2026, dice que los parámetros van al final del texto, con un espacio antes de los guiones y sin comas ni puntos dentro del parámetro. La proporción se cambia con `--ar` o `--aspect`. Las imágenes salen cuadradas si no indicas otra cosa.
 
 ```
 Dirección de marca para un [oficio] en España, [adjetivo], motivo de [objeto], formas planas, paleta de 3 colores, sin letras, sin eslogan, aspecto de vector --ar 1:1
 ```
 
-No pongas `--v` con un número inventado. La misma lista trata la versión como un parámetro aparte (`--v`), y la documentación de referencia de imagen cambia según el modelo: en la versión 7 existe Omni Reference (`--oref`); en la 8.x la propia ayuda manda al Edit Model. Para una dirección de marca todavía no necesitas subir una foto. Si más adelante quieres clavar un objeto real, el flujo está en [fotos de producto](/guias/midjourney-fotos-producto).
+No pongas `--v` con un número inventado. La misma lista trata la versión como un parámetro aparte (`--v`). La [página de versiones](https://docs.midjourney.com/hc/en-us/articles/32199405667853-Version), leída el mismo día, dice que la versión por defecto es la 8.2 desde el 24 de julio de 2026. En la 7, la referencia de un objeto es Omni Reference (`--oref`). En la 8.1 y la 8.2, la ayuda manda al Edit Model. Para una dirección de marca todavía no necesitas subir una foto. Si más adelante quieres clavar un objeto real, el flujo está en [fotos de producto](/guias/midjourney-fotos-producto).
 
 Genera pocos grids y quédate con una dirección. Cambiar de estilo en cada prompt es no tener identidad. Si el PNG trae letras, descártalo. La documentación no promete texto legible, y un nombre mal escrito en el símbolo se queda.
 
@@ -57,4 +57,4 @@ Prueba el símbolo en tres sitios nada más: una tarjeta, la cabecera de una red
 
 Cuando la marca tenga que vender un objeto, las fotos son otro trabajo. Un logotipo generado no es la foto principal de un anuncio ni de una ficha.
 
-[Análisis de Midjourney](/herramientas/midjourney) para planes y para lo que la ficha ya leyó el 1 de octubre de 2026. Esta página no repite la tarifa.
+[Análisis de Midjourney](/herramientas/midjourney) para planes y para lo que la ficha releyó el 2 de diciembre de 2026. Esta página no repite la tarifa.

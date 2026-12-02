@@ -16,7 +16,7 @@ amazonPicks:
     price: 39
 featured: false
 pubDate: 2026-08-24
-updatedDate: 2026-10-01
+updatedDate: 2026-12-02
 ---
 
 Midjourney se inventa objetos bonitos que no son el tuyo: un asa de más, un logo que no se lee, un plástico que parece cerámica. Para una ficha o una tienda, la imagen que demuestra que el objeto existe es una foto. El render, si lo usas, es el ambiente. Esta guía no mide ventas ni cita una norma de Amazon que no hayamos leído en tu Seller Central.
@@ -29,11 +29,13 @@ Haz tres fotos reales antes de abrir Midjourney: el objeto entero, un detalle qu
 
 ## Según el modelo que tengas abierto
 
-La documentación no es la misma en todas las versiones. Leída el 1 de octubre de 2026:
+La documentación no es la misma en todas las versiones. Releída el 2 de diciembre de 2026:
 
-En la versión 7, [Omni Reference](https://docs.midjourney.com/hc/en-us/articles/36285124473997-Omni-Reference) mete un personaje, un objeto o un vehículo de una imagen de referencia. En Discord se escribe `--oref` y la URL, una sola imagen. El peso `--ow` va de 1 a 1.000, y el valor por defecto es 100. La propia página recomienda quedarse por debajo de 400 salvo que uses un stylize muy alto, porque si no el resultado se vuelve impredecible. También dice que gasta el doble de tiempo de GPU que una imagen normal de la v7, que no va con Fast, Draft, el modo conversacional ni `--q 4`, y que un logo o un detalle fino puede no coincidir con la referencia. Hace falta un prompt de texto además de la foto. Y hace falta tener derecho a usar esa imagen.
+La [página de versiones](https://docs.midjourney.com/hc/en-us/articles/32199405667853-Version) dice que la versión por defecto es la 8.2, y que lo es desde el 24 de julio de 2026. Si no has cambiado el ajuste, el camino de la referencia es el Edit Model, no Omni Reference.
 
-En la 8.x, la [lista de parámetros](https://docs.midjourney.com/hc/en-us/articles/32859204029709-Parameter-List) marca Omni Reference como sustituida por el Edit Model, y la [página del Edit Model](https://docs.midjourney.com/hc/en-us/articles/48495453462797-Edit-Model) dice que genera con hasta cuatro imágenes de referencia. En Discord, `--edit` y las URLs separadas por espacios. La proporción por defecto de ese modo intenta seguir a la primera imagen; si quieres otra, `--ar`. Puedes escribir instrucciones («pon esto sobre una mesa de desayuno») además de describir la escena. `--raw` reduce el adorno automático.
+En la versión 7, [Omni Reference](https://docs.midjourney.com/hc/en-us/articles/36285124473997-Omni-Reference) mete un personaje, un objeto o un vehículo de una imagen de referencia. En Discord se escribe `--oref` y la URL, una sola imagen. El peso `--ow` va de 1 a 1.000, y el valor por defecto es 100. La propia página recomienda quedarse por debajo de 400 salvo que uses un stylize muy alto, porque si no el resultado se vuelve impredecible. También dice que gasta el doble de tiempo de GPU que una imagen normal de la v7, que no va con Fast, Draft, el modo conversacional ni `--q 4`, y que un logo o un detalle fino puede no coincidir con la referencia. Hace falta un prompt de texto además de la foto. Y hace falta tener derecho a usar esa imagen. La misma página manda a la 8.x al Edit Model.
+
+En la 8.1 y la 8.2, la [lista de parámetros](https://docs.midjourney.com/hc/en-us/articles/32859204029709-Parameter-List) marca Omni Reference como sustituida por el Edit Model, y la [página del Edit Model](https://docs.midjourney.com/hc/en-us/articles/48495453462797-Edit-Model) dice que es compatible con esas dos versiones y que genera con hasta cuatro imágenes de referencia. En Discord, `--edit` y las URLs separadas por espacios. La proporción por defecto de ese modo intenta seguir a la primera imagen; si quieres otra, `--ar`. Puedes escribir instrucciones («pon esto sobre una mesa de desayuno») además de describir la escena. `--raw` reduce el adorno automático.
 
 No mezcles los dos parámetros «por si acaso». Mira qué versión estás usando y usa el que documenta esa versión. Los parámetros van al final, con espacio antes de los guiones y sin comas dentro, como explica la lista.
 
@@ -55,4 +57,4 @@ No hemos leído, el 1 de octubre de 2026, la página de requisitos de imagen den
 
 Mientras tanto, el criterio de redacción es simple. La imagen que identifica el producto es la foto real. Una escena generada, si la ayuda de tu cuenta la admite, va detrás y no debe parecer la foto de estudio del objeto. Si el render enseña un producto distinto del que envías, no lo subas aunque «quede mejor».
 
-El título y las viñetas de la ficha son otro flujo: [descripciones con Copy.ai](/guias/copyai-descripciones-amazon). El precio y los planes de Midjourney están en la [ficha](/herramientas/midjourney), con la lectura del 1 de octubre de 2026.
+El título y las viñetas de la ficha son otro flujo: [descripciones con Copy.ai](/guias/copyai-descripciones-amazon). El precio y los planes de Midjourney están en la [ficha](/herramientas/midjourney), con la lectura del 2 de diciembre de 2026.
