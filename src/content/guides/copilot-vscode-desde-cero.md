@@ -16,15 +16,18 @@ amazonPicks:
     price: 89
 featured: true
 pubDate: 2026-08-16
+updatedDate: 2026-12-09
 ---
 
 Copilot no se configura como un linter. Se instala, se entra con la cuenta de GitHub y se aprende a base de rechazar sugerencias. Esto es el primer día en Visual Studio Code, igual en Windows, macOS o Linux.
 
 ## Mira el plan antes de instalar nada
 
-Hace falta una cuenta de GitHub. Copilot Individual se paga aparte. Estudiantes y maintainers de proyectos open source populares pueden tenerlo gratis. Entra en github.com/settings/copilot antes de tocar VS Code: si el plan no está activo, la extensión se instala y no completa.
+Hace falta una cuenta de GitHub. El nombre «Copilot Individual» ya no está en la [página de planes](https://docs.github.com/en/copilot/get-started/plans), leída el 9 de diciembre de 2026. Los de persona son Free, Student, Pro, Pro+ y Max. Pro es el de pago de entrada: 10 USD al mes en esa tabla. Free limita las sugerencias en línea a 2.000 completados al mes, y la misma página lo reserva a quien no tiene ya Copilot por una organización o una empresa. Student es gratis para estudiantes verificados. Docentes verificados y mantenedores de proyectos de código abierto populares pueden optar a Pro sin pagar: lo escribe como posibilidad, no como un alta automática.
 
-Si la empresa usa Copilot Business, no montes el plan personal encima. Acabas con dos políticas de retención de código peleándose.
+Entra en github.com/settings/copilot antes de tocar VS Code: si el plan no está activo, la extensión se instala y no completa. Si la empresa te da un asiento, no montes el plan personal encima. Acabas con dos políticas de retención de código peleándose.
+
+Esa tabla añade, para algunas empresas, Copilot access: 0 USD por asiento con licencia de GitHub Enterprise Cloud, o 10 USD por usuario al mes como Copilot Standalone, sin créditos incluidos y con el uso medido aparte. No es el Pro que contratas tú. Los créditos del plan personal están en la [ficha](/herramientas/github-copilot), con la fecha en que se leyeron. Si no coinciden con esta página, manda la documentación.
 
 ## La extensión que sí es la oficial
 
