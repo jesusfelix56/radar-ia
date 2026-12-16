@@ -1,6 +1,6 @@
 ---
 title: Cómo escribir una reclamación al banco o a una aerolínea con Claude
-description: Hechos, una petición y el cauce que publican el Banco de España y AESA. El borrador no elige el importe ni el artículo. Redacción de octubre de 2026.
+description: Hechos, una petición y el cauce que publican el Banco de España y AESA. El borrador no elige el importe ni el artículo. La FAQ de AESA se releyó el 16 de diciembre de 2026; el portal del Banco de España, no.
 category: Tutorial
 tags:
   - claude
@@ -16,7 +16,7 @@ amazonPicks:
     price: 11
 featured: false
 pubDate: 2026-08-19
-updatedDate: 2026-10-01
+updatedDate: 2026-12-16
 ---
 
 Claude escribe cartas que suenan educadas. En una reclamación, esa educación pide «valorar la posibilidad» y el escrito se archiva. Esta página ata el borrador. No es asesoramiento. Una versión anterior decía que el recorte final era el 40 % del valor. No hay una medición detrás. El recorte se hace igual: fuera disculpas, fuera adjetivos, dentro los hechos.
@@ -43,7 +43,7 @@ Esos plazos van en tu calendario, no como una amenaza en el primer párrafo. En 
 
 ## Vuelo: primero la compañía
 
-Las [preguntas frecuentes de AESA](https://www.seguridadaerea.gob.es/es/preguntas-frecuentes-derechos-pasajeros), con última modificación el 23 de marzo de 2026 y leídas el 1 de octubre de 2026, dicen que antes de acudir a AESA hay que reclamar a la aerolínea por sus canales y guardar el justificante. Hay que esperar al menos un mes. El plazo para reclamar a la compañía es de cinco años desde el vuelo. Para presentar la reclamación ante AESA, un año desde esa reclamación previa.
+Las [preguntas frecuentes de AESA](https://www.seguridadaerea.gob.es/es/preguntas-frecuentes-derechos-pasajeros) marcan como última modificación el 9 de diciembre de 2026. Las releímos el 16 de diciembre. Siguen diciendo que antes de acudir a AESA hay que reclamar a la aerolínea por sus canales y guardar el justificante, que hay que esperar al menos un mes, que el plazo para reclamar a la compañía es de cinco años desde el vuelo y que el de AESA es de un año desde esa reclamación previa. El cambio de fecha no ha movido esos plazos.
 
 La misma página resume los derechos del Reglamento (CE) 261/2004 como información, asistencia y reembolso o transporte alternativo, y una compensación económica que puede corresponder según el caso. La cifra que escribe ahí es un rango de 250 a 600 euros. No la copies al borrador como si fuera la tuya: depende de las circunstancias, y Claude no las ha comprobado. Si no tienes el supuesto claro, pide la devolución de lo que pagaste y la asistencia, y deja la compensación en «la que corresponda según el reglamento», o calcúlala tú en la web de AESA.
 
